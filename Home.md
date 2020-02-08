@@ -1,2 +1,17 @@
-# KSU CS3502 Operating Systems: Virtual Machine and Operating System Project #
+# Virtual Machine and Operating System Project #
+This is the git repository for our submission of the _KSU CS3502 Operating Systems_ semester-long project.
+
+Contributors are:
+* Natan Beraki (NaShBe)
+* 
+***
+
+This wiki is split into the following sections:
+* Project Information and Criteria
+  * Project Phases
+  * Rubric
+  * Diagrams
+* Software Documentation
+  * General Information
+  * Code Documentation
 
