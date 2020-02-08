@@ -1,4 +1,4 @@
-# Virtual Machine and Operating System Project #
+# Virtual Machine and Operating System Project (VMOS) #
 This is the git repository for our submission of the _KSU CS3502 Operating Systems_ semester-long project.
 
 Contributors are:
