@@ -7,4 +7,7 @@ lib (library): any header files or similar files a user of this program might ne
    * harddrive.c: dynamic library for modular connection of the disc to the system
    * dma_controller.h: header for DMA-specific functionalities in architecture.h 
    * architecture.h: exposes functions to create and cycle through multiple cores
-   * architecture.h
+   * architecture.c: CPU core definition, interaction with RAM and DMA devices, ALU definition, and macros
+* virtual operating system
+   * archE.h: header file for executable file format
+
