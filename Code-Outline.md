@@ -1,4 +1,4 @@
-**src (source)**: all implementation files will are stored here
+**src (source)**: all implementation files are stored here
 
 **include**: any header files that are development-specific are stored here
 
