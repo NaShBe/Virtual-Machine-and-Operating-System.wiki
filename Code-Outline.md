@@ -10,4 +10,7 @@ lib (library): any header files or similar files a user of this program might ne
    * architecture.c: CPU core definition, interaction with RAM and DMA devices, ALU definition, and macros
 * virtual operating system
    * archE.h: header file for executable file format
+* misc: other aspects of the software
+   * handler.h: exposes access to error handling
+   * handler.c: handles abort errors
 
