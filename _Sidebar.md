@@ -1,4 +1,4 @@
-[Home](https://github.com/NaShBe/Virtual-Machine-and-Operating-System/wiki/Home-Page---VMOS)
+[Home](https://github.com/NaShBe/Virtual-Machine-and-Operating-System/wiki)
 
 Project Information and Criteria
 * Project Phases
