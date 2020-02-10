@@ -8,4 +8,4 @@ Project Information and Criteria
 Software Documentation
 * General Information
 * Code Documentation
-   * Code Outline
+   * [Code Outline](https://github.com/NaShBe/Virtual-Machine-and-Operating-System/wiki/Code-Outline)
