@@ -25,7 +25,7 @@ We are considering these standards while developing our own for this project:
       * For if/else, while/do-while, and other flow statements, brackets should always be included even if they enclose only one line.
    * ### Whitespace and New-lines
       * Every simple statement should be in its own line. Do not have more than one simple statement per line.
-      * For complex statements like flow statements, indent the enclosed code once.
+      * Indent the enclosed code once per level of scope.
 * ## Data Types
    * For any pointers in VMOS's virtual RAM, use arch_addr instead of pointer value.
    * When using memory within the virtual RAM, use arch_word, arch_halfword, arch_byte, and arch_doubleword.
