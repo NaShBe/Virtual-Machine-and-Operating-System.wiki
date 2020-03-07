@@ -39,7 +39,7 @@ We are considering these standards while developing our own for this project:
 #define VMOS_FILE_H
 
 /* Macro Section 1 */	// separate sections for organization
-#define MY_MACRO1 "some string"
+#define MY_MACRO1    "some string"
 #define print_file() printf(__FILE__)
 
 /* Macro Section 2 */	// you don't have to separate macros into sections except for #include
@@ -65,11 +65,11 @@ typedef struct	// structs/unions/enums shouldn't have identifiers if typedef'd &
 } my_defined_typedef;
 
 typedef struct extern_typedef extern_typedef;	// externally defined struct, hides implementation
-typedef vmos_int new_type; // typedefs without bodies should be grouped without whitespace
+typedef vmos_int              new_type; // typedefs without bodies should be grouped without whitespace
 
 extern vmos_int sub_from_value(vmos_int* );	// function prototypes go after data types/typedefs
 extern vmos_int add_from_value(vmos_int* );	// do not include argument names in prototypes
-extern inline vmos_int get_value(vmos_int* ); // put inline function prototypes last
+extern inline   vmos_int get_value(vmos_int* ); // put inline function prototypes last
 
 #endif  /* file.h */
 ```
