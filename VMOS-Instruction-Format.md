@@ -9,6 +9,7 @@ VMOS is a 32-bit architecture with fixed instruction lengths. Each instruction c
 VMOS has four different instruction formats for specific subsets of instructions:
 * **Arithmetic** (`R`), which provides formatting for mathematical instructions such as `MOV`, `ADD`, `SUB`, `MUL`, and `DIV`
 * **Conditional Jump/Immediate** (`I`), which provides formatting for immediate value and branch instructions such as `MOVI` and `BNE`
+   * ***NOTE: ST and LD instructions are treated as branch instructions (covered below)***
 * **Unconditional Jump** (`J`), which provides formatting for the `JUMP` and `HLT` instructions
    * ***NOTE: This format is used for interrupts as well (covered below)***
 * **Input/Output** (`IO`), which provides formatting for the `RD` and `WR` instructions
@@ -35,11 +36,22 @@ The arithmetic instructions of the [VMOS Instruction Set](https://github.com/NaS
 #### Conditional Branching Instructions
 | ***bits:***  | 2      | 6      | 4     | 4     | 16                |
 |--------------|--------|--------|-------|-------|-------------------|
-| ***field:*** | FORMAT | OPCODE | B-reg | D-reg | address |
+| ***field:*** | I | OPCODE | B-reg | D-reg | address |
 #### Immediate Value Instructions
 | ***bits:***  | 2      | 6      | 4     | 4     | 16                |
 |--------------|--------|--------|-------|-------|-------------------|
-| ***field:*** | FORMAT | OPCODE | B-reg | padding | immediate value |
+| ***field:*** | I | OPCODE | B-reg | padding | immediate value |
+* The `I` field should *always* be `01` for conditional branch/immediate instructions
+##### For Conditional Branch Instructions:
+* The `B-reg` field holds the first operand, which is the register to have its content compared
+* The `D-reg` field holds the second operand, which is the register that will have its content compared with `B-reg`'s content
+* The `address` field is the address that will be jumped to if the comparison is true
+##### For Immediate Value Instructions:
+* The `B-reg` is the only operand, which is the register that will have its content modified by the instruction
+* The `padding` field (relabeled from `d-reg`) must contain nothing but zeros
+* The `immediate` field is the value that will be used to modify the `b-reg` content depending on the instruction
+##### For Store/Load Instructions:
+
 ### Conditions
 ## Unconditional Jump/Interrupt Instructions
 ### Summary
