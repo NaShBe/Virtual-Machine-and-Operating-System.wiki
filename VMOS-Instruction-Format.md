@@ -32,6 +32,14 @@ The arithmetic instructions of the [VMOS Instruction Set](https://github.com/NaS
 ## Conditional/Immediate Instructions
 ### Summary
 ### Formatting
+#### Conditional Branching Instructions
+| ***bits:***  | 2      | 6      | 4     | 4     | 16                |
+|--------------|--------|--------|-------|-------|-------------------|
+| ***field:*** | FORMAT | OPCODE | B-reg | D-reg | address |
+#### Immediate Value Instructions
+| ***bits:***  | 2      | 6      | 4     | 4     | 16                |
+|--------------|--------|--------|-------|-------|-------------------|
+| ***field:*** | FORMAT | OPCODE | B-reg | padding | immediate value |
 ### Conditions
 ## Unconditional Jump/Interrupt Instructions
 ### Summary
