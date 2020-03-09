@@ -1,0 +1,19 @@
+# VMOS Instruction Set #
+**As per the CS3502 Operating System Requirements, the VMOS Instruction Set contains the following 26 instructions. It is recommended you read the VMOS Instruction Format to accompany this document for better understanding, but a table is provided for you at the end of this document for easier reading.**
+
+## Input/Output Instructions
+### Read (RD)
+
+### Write (WR)
+## Arithmetic Instructions
+### Move (MOV)
+The `MOV` instruction will move the content of 
+### Add (ADD)
+The `ADD` instruction will add the contents of the two source registers together and write the result of the addition into the specified destination register.
+* `ADD R1 R2 R3` - _Add register 1 and register 2. Write the result into register 3._
+### Subtract (SUB)
+### Multiply (MUL)
+### Divide (DIV)
+### Set if Less Than (SLT)
+## Conditional/Immediate Instructions
+## Unconditional/Interrupt Instructions
