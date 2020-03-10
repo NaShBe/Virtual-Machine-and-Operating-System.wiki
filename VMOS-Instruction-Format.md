@@ -11,7 +11,7 @@ VMOS has four different instruction formats for specific subsets of instructions
 * **Conditional Jump/Immediate** (`I`), which provides formatting for immediate value and branch instructions such as `MOVI` and `BNE`
    * ***NOTE: ST and LD instructions are treated as branch instructions (covered below)***
 * **Unconditional Jump** (`J`), which provides formatting for the `JUMP` and `HLT` instructions
-   * ***NOTE: This format is used for interrupts as well (covered below)***
+   * ***NOTE: This format is used for software interrupts as well (covered below)***
 * **Input/Output** (`IO`), which provides formatting for the `RD` and `WR` instructions
 ## Arithmetic Instructions
 ### Summary
@@ -27,9 +27,9 @@ The arithmetic instructions of the [VMOS Instruction Set](https://github.com/NaS
 * The `D-reg` field holds the last operand, generally the register to hold the result of any operation
 * The `padding` field should contain nothing but zeros for all 12 bits
 ### Conditions
-* The `padding` field must contain nothing but zeros, otherwise it will cause a `undefined instruction` interrupt
+* The `padding` field must contain nothing but zeros, otherwise it will cause an `undefined instruction` interrupt
 * The `R` field must always be `00`, otherwise it will cause an `undefined instruction` interrupt
-* The `OPCODE` field must be a valid arithmetic opcode value, otherwise it will cause a `undefined instruction` interrupt
+* The `OPCODE` field must be a valid arithmetic opcode value, otherwise it will cause an `undefined instruction` interrupt
 ## Conditional/Immediate Instructions
 ### Summary
 ### Formatting
@@ -47,12 +47,16 @@ The arithmetic instructions of the [VMOS Instruction Set](https://github.com/NaS
 * The `D-reg` field holds the second operand, which is the register that will have its content compared with `B-reg`'s content
 * The `address` field is the address that will be jumped to if the comparison is true
 ##### For Immediate Value Instructions:
-* The `B-reg` is the only operand, which is the register that will have its content modified by the instruction
+* The `B-reg` field is the only operand, which is the register that will have its content modified by the instruction
 * The `padding` field (relabeled from `d-reg`) must contain nothing but zeros
 * The `immediate` field is the value that will be used to modify the `b-reg` content depending on the instruction
 ##### For Store/Load Instructions:
-
+* The `B-reg` field is the first operand, which is the register that holds the base address to store to or load from
+* The `D-reg` field is the second operand, which is the register that will have its content stored in memory or loaded from memory
+* The `address` field is the offset from the address held in `B-reg`:
+   * Effective address stored/loaded: Content of `B-reg` + `address`
 ### Conditions
+* For immediate value instructions, `D-reg` is never used and so should be replaced with zeroed `padding` instead, otherwise it will cause an `undefined instruction` interrupt
 ## Unconditional Jump/Interrupt Instructions
 ### Summary
 ### Formatting
