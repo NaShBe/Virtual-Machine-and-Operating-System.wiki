@@ -16,6 +16,7 @@ The `ADD` instruction will add the contents of the two source registers together
 The `SUB` instruction will subtract the content of the first source register by the content of the second source register and write the result of the subtraction into the specified destination register.
 * `SUB R1 R2 R3` - _Subtract register 1 by register 2. Write the results into register 3._
 ### Multiply (MUL)
+The `MUL` instruction will 
 ### Divide (DIV)
 ### Set if Less Than (SLT)
 ## Conditional/Immediate Instructions
