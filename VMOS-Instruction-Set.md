@@ -7,7 +7,7 @@
 ### Write (WR)
 ## Arithmetic Instructions
 ### Move (MOV)
-The `MOV` instruction will move the content of the first source register into the second source register.
+The `MOV` instruction will move the content of the first source register into the specified destination register.
 * `MOV R1 R2` - _Move the content of register 1 into register 2. Register 1 and register 2 will both hold the same content._
 ### Add (ADD)
 The `ADD` instruction will add the contents of the two source registers together and write the result of the addition into the specified destination register.
