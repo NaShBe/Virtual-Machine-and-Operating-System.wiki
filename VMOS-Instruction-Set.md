@@ -3,7 +3,7 @@
 
 ## Input/Output Instructions
 ### Read (RD)
-
+The `RD` instruction will call a `DMA-instruction` interrupt and request data be stored into the first source register from the specified address of the device grabbed at
 ### Write (WR)
 ## Arithmetic Instructions
 ### Move (MOV)
